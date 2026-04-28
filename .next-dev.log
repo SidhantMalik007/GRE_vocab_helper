@@ -1,0 +1,393 @@
+
+> levo-gre-vocab-helper@0.1.0 dev
+> next dev
+
+   ▲ Next.js 15.5.14
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.1.92:3000
+   - Experiments (use with caution):
+     ⨯ devtoolSegmentExplorer
+
+ ✓ Starting...
+ ✓ Ready in 2.2s
+ ○ Compiling /learn ...
+ ✓ Compiled /learn in 5.3s (1449 modules)
+ GET /learn 200 in 1654ms
+ GET /learn 200 in 6272ms
+ ○ Compiling / ...
+ ✓ Compiled / in 656ms (1460 modules)
+ GET / 200 in 807ms
+ GET / 200 in 140ms
+ GET /learn 200 in 33ms
+ ✓ Compiled in 757ms (1460 modules)
+ GET /learn 200 in 146ms
+ ✓ Compiled in 634ms (1460 modules)
+ GET /learn 200 in 145ms
+ ✓ Compiled in 695ms (1460 modules)
+ GET /learn 200 in 158ms
+ GET /learn 200 in 239ms
+ GET /learn 200 in 54ms
+ ✓ Compiled in 626ms (1460 modules)
+ GET /learn 200 in 160ms
+ GET /learn 200 in 190ms
+ GET / 200 in 40ms
+ GET / 200 in 54ms
+ ✓ Compiled in 586ms (1460 modules)
+ GET / 200 in 206ms
+ ✓ Compiled in 213ms (665 modules)
+ GET / 200 in 36ms
+ GET / 200 in 72ms
+ GET /learn 200 in 138ms
+ ✓ Compiled in 828ms (1446 modules)
+ GET / 200 in 318ms
+ ○ Compiling /_error ...
+ GET / 500 in 4133ms
+ GET / 500 in 16ms
+ GET / 500 in 16ms
+ GET / 500 in 19ms
+ ✓ Compiled /_error in 1047ms (900 modules)
+ GET / 200 in 560ms
+ ✓ Compiled in 291ms (900 modules)
+ GET / 200 in 142ms
+ GET / 500 in 364ms
+ GET / 500 in 19ms
+ ○ Compiling /_error ...
+ GET / 500 in 100ms
+ GET / 500 in 144ms
+ GET / 500 in 126ms
+ ✓ Compiled /_error in 1387ms (1806 modules)
+ GET / 200 in 499ms
+ GET /learn 200 in 374ms
+ GET /learn 200 in 47ms
+ ✓ Compiled in 647ms (1710 modules)
+ GET / 200 in 197ms
+ GET /learn 200 in 184ms
+ GET /learn 200 in 35ms
+ GET / 200 in 22ms
+ GET /learn 200 in 23ms
+ GET / 200 in 21ms
+ GET /learn 200 in 23ms
+ GET / 200 in 22ms
+ GET /learn 200 in 23ms
+ GET /learn 200 in 46ms
+ GET /learn 200 in 48ms
+ GET /learn 500 in 396ms
+ GET /learn 500 in 15ms
+ GET /learn 500 in 43ms
+ ○ Compiling /_error ...
+ GET /learn 500 in 19ms
+ GET /learn 500 in 17ms
+ GET /learn 500 in 15ms
+ ✓ Compiled /_error in 1432ms (1806 modules)
+ GET /learn 200 in 116ms
+ GET /learn 200 in 443ms
+ ✓ Compiled in 481ms (1792 modules)
+ GET /learn 200 in 296ms
+ GET / 200 in 110ms
+ GET /learn 200 in 179ms
+ GET /learn 200 in 50ms
+ ✓ Compiled in 812ms (1806 modules)
+ GET /learn 200 in 185ms
+ ✓ Compiled in 386ms (1806 modules)
+ GET /learn 200 in 134ms
+ ✓ Compiled in 367ms (1806 modules)
+ GET /learn 200 in 66ms
+ ✓ Compiled in 508ms (1806 modules)
+ GET /learn 200 in 82ms
+ ✓ Compiled in 460ms (1806 modules)
+ GET /learn 200 in 68ms
+ ✓ Compiled in 470ms (1806 modules)
+ GET /learn 200 in 141ms
+ GET /learn 200 in 235ms
+ ✓ Compiled in 1013ms (1806 modules)
+ GET /learn 200 in 233ms
+ GET /learn 200 in 206ms
+ ✓ Compiled in 439ms (1806 modules)
+ GET /learn 200 in 113ms
+ ✓ Compiled in 415ms (1806 modules)
+ GET /learn 200 in 86ms
+ ✓ Compiled in 431ms (1806 modules)
+ GET /learn 200 in 75ms
+ ✓ Compiled in 502ms (1806 modules)
+ GET /learn 200 in 78ms
+ ✓ Compiled in 549ms (1806 modules)
+ GET /learn 200 in 75ms
+ ✓ Compiled in 398ms (1806 modules)
+ GET /learn 200 in 65ms
+ ✓ Compiled in 720ms (1806 modules)
+ GET /learn 200 in 134ms
+ GET /learn 500 in 20ms
+ GET /learn 500 in 21ms
+ GET /learn 500 in 18ms
+ GET /learn 500 in 16ms
+ GET /learn 500 in 17ms
+ GET /learn 200 in 141ms
+ GET /learn 500 in 16ms
+ GET /learn 500 in 125ms
+ GET /learn 500 in 171ms
+ GET /learn 500 in 104ms
+ GET /learn 500 in 118ms
+ ✓ Compiled in 1737ms (1806 modules)
+ GET /learn 200 in 454ms
+ GET /learn 200 in 65ms
+ GET /learn 200 in 74ms
+ ✓ Compiled in 1143ms (1804 modules)
+ ✓ Compiled in 396ms (816 modules)
+ GET /learn 200 in 392ms
+ GET /learn 200 in 37ms
+ ✓ Compiled in 653ms (1804 modules)
+ GET /learn 200 in 162ms
+ GET /learn 200 in 282ms
+ GET /learn 200 in 246ms
+ GET /learn 200 in 229ms
+ GET /learn 200 in 96ms
+ GET /learn 200 in 137ms
+ GET /learn 200 in 224ms
+ GET /learn 200 in 139ms
+ GET /learn 200 in 84ms
+ GET /learn 200 in 104ms
+ GET /learn 200 in 193ms
+ GET /learn 200 in 54ms
+ GET /learn 200 in 194ms
+ GET / 200 in 33ms
+ GET /learn 200 in 148ms
+ GET /learn 200 in 243ms
+ GET /learn 200 in 57ms
+ GET /learn 200 in 55ms
+ GET / 200 in 48ms
+ GET / 500 in 389ms
+ GET /learn 200 in 61ms
+ GET /learn 200 in 357ms
+ GET /learn 200 in 439ms
+ GET /learn 200 in 125ms
+ GET /learn 200 in 106ms
+ GET /learn 200 in 229ms
+ GET /learn 200 in 71ms
+ GET /learn 200 in 176ms
+ GET /learn 200 in 181ms
+ GET /learn 200 in 276ms
+ GET /learn 200 in 101ms
+ GET /learn 200 in 236ms
+ GET /learn 200 in 259ms
+ GET /learn 200 in 43ms
+ GET /learn 200 in 886ms
+ GET /learn 200 in 55ms
+ GET /learn 200 in 62ms
+ GET /learn 200 in 79ms
+ GET /learn 200 in 746ms
+ GET /learn 200 in 63ms
+ GET /learn 200 in 232ms
+ GET /learn 200 in 500ms
+ GET /learn 200 in 80ms
+ GET /learn 200 in 110ms
+ GET /learn 200 in 62ms
+ GET / 500 in 310ms
+ GET /learn 200 in 59ms
+ GET /learn 200 in 186ms
+ GET /learn 200 in 132ms
+ GET /learn 200 in 117ms
+ GET /learn 200 in 189ms
+ GET /learn 200 in 52ms
+ GET /learn 200 in 49ms
+ GET /learn 200 in 58ms
+ GET /learn 200 in 565ms
+ GET /learn 200 in 570ms
+ GET /learn 200 in 65ms
+ GET /learn 200 in 68ms
+ GET /learn 200 in 201ms
+ GET /learn 200 in 47ms
+ GET /learn 200 in 48ms
+ GET /learn 200 in 57ms
+ GET / 200 in 51ms
+ GET / 500 in 466ms
+ ✓ Compiled in 1746ms (1806 modules)
+ GET / 200 in 801ms
+ GET / 200 in 857ms
+ GET /learn 200 in 815ms
+ GET /learn 200 in 297ms
+ GET / 200 in 43ms
+ GET / 200 in 84ms
+ GET /learn 200 in 188ms
+ GET / 200 in 79ms
+ GET /learn 200 in 71ms
+ ✓ Compiled in 7.3s (1806 modules)
+ GET / 200 in 1894ms
+ GET / 200 in 103ms
+ GET / 200 in 83ms
+ GET / 200 in 209ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 6.4s (1811 modules)
+ GET /ledger 404 in 6931ms
+ GET / 200 in 109ms
+ GET / 200 in 109ms
+ ✓ Compiled in 4.3s (1806 modules)
+ ✓ Compiled in 842ms (817 modules)
+ GET / 200 in 782ms
+ GET / 200 in 616ms
+ GET / 200 in 1102ms
+ GET / 200 in 262ms
+ ✓ Compiled in 1074ms (1792 modules)
+ GET / 200 in 455ms
+ GET / 200 in 128ms
+ ✓ Compiled in 1594ms (1806 modules)
+ GET / 200 in 193ms
+ GET / 200 in 61ms
+ GET / 200 in 456ms
+ GET / 200 in 124ms
+ ✓ Compiled in 594ms (1792 modules)
+ GET / 200 in 272ms
+ GET / 200 in 77ms
+ GET /learn 200 in 62ms
+ GET /learn 200 in 179ms
+ GET / 200 in 19ms
+ ✓ Compiled in 3s (1792 modules)
+ GET / 200 in 1708ms
+ GET / 200 in 310ms
+ GET / 200 in 155ms
+ GET / 200 in 153ms
+ GET / 200 in 89ms
+ ✓ Compiled in 1822ms (1806 modules)
+ GET / 200 in 150ms
+ GET / 200 in 63ms
+ ✓ Compiled in 586ms (1806 modules)
+ GET / 200 in 590ms
+ GET / 200 in 52ms
+ ✓ Compiled in 195ms (817 modules)
+ GET / 200 in 58ms
+ GET / 200 in 45ms
+ ✓ Compiled in 1979ms (1814 modules)
+ GET / 200 in 368ms
+ GET / 200 in 65ms
+ GET / 200 in 134ms
+ GET /learn 200 in 191ms
+ GET / 200 in 84ms
+ GET /learn 200 in 114ms
+ ✓ Compiled in 5.4s (1800 modules)
+ GET /learn 200 in 633ms
+ GET / 200 in 387ms
+ GET /learn 200 in 539ms
+ GET / 200 in 458ms
+ ✓ Compiled in 611ms (1814 modules)
+ GET / 200 in 291ms
+ GET /learn 200 in 340ms
+ GET / 200 in 174ms
+ GET /learn 200 in 178ms
+ ✓ Compiled in 1754ms (1814 modules)
+ GET / 200 in 275ms
+ GET /learn 200 in 332ms
+ GET / 200 in 220ms
+ GET /learn 200 in 151ms
+ ✓ Compiled in 518ms (1814 modules)
+ GET / 200 in 148ms
+ GET /learn 200 in 164ms
+ GET / 200 in 160ms
+ GET /learn 200 in 123ms
+ GET / 200 in 190ms
+ GET / 200 in 111ms
+ GET /learn?set=1 200 in 43ms
+ GET / 200 in 32ms
+ GET /learn?set=1 200 in 279ms
+ GET / 200 in 742ms
+ GET /learn?set=1 200 in 788ms
+ GET / 200 in 726ms
+ GET /learn 200 in 730ms
+ GET / 200 in 195ms
+ GET / 200 in 234ms
+ GET /learn 200 in 232ms
+ GET /learn?set=1 200 in 243ms
+ GET /learn 200 in 102ms
+ GET /learn 200 in 78ms
+ ✓ Compiled in 1989ms (1814 modules)
+ GET / 200 in 627ms
+ GET /learn 200 in 652ms
+ GET / 200 in 579ms
+ GET /learn?set=1 200 in 629ms
+ GET /learn 200 in 213ms
+ ✓ Compiled in 611ms (1814 modules)
+ GET / 200 in 353ms
+ GET / 200 in 369ms
+ GET /learn 200 in 375ms
+ GET /learn?set=1 200 in 381ms
+ GET /learn 200 in 85ms
+ GET / 200 in 233ms
+ GET /learn?set=1 200 in 124ms
+ ✓ Compiled in 9.4s (1814 modules)
+ GET /learn?set=1 200 in 494ms
+ GET / 200 in 569ms
+ GET / 200 in 568ms
+ GET /learn 200 in 616ms
+ GET /learn?set=1 200 in 617ms
+ GET /learn 200 in 148ms
+ GET / 200 in 66ms
+ GET / 200 in 1323ms
+ GET / 200 in 174ms
+ GET /learn?set=2 200 in 131ms
+ GET / 200 in 52ms
+ GET /learn?set=2 200 in 48ms
+ ○ Compiling /_not-found ...
+ ✓ Compiled /_not-found in 6.4s (1819 modules)
+ GET / 404 in 6850ms
+ GET / 500 in 1091ms
+ GET / 500 in 382ms
+ GET / 500 in 1092ms
+ GET / 500 in 382ms
+ GET /learn?set=1 500 in 1164ms
+ GET /learn?set=1 500 in 195ms
+ GET /learn?set=2 500 in 1164ms
+ GET /learn?set=2 500 in 196ms
+ GET /learn 500 in 1163ms
+ GET /learn 500 in 196ms
+ GET / 500 in 607ms
+ GET / 500 in 374ms
+ GET / 500 in 605ms
+ GET / 500 in 374ms
+ GET /learn 500 in 802ms
+ GET /learn 500 in 201ms
+ GET /learn?set=2 500 in 792ms
+ GET /learn?set=2 500 in 201ms
+ GET /learn?set=1 500 in 782ms
+ GET /learn?set=1 500 in 201ms
+ GET /learn 500 in 955ms
+ GET /learn 500 in 94ms
+ GET /learn 500 in 177ms
+ GET /learn 500 in 43ms
+ GET /learn 500 in 240ms
+ GET /learn 500 in 67ms
+ GET / 500 in 196ms
+ GET / 500 in 65ms
+ GET /learn?set=2 500 in 165ms
+ GET /learn?set=2 500 in 59ms
+ GET / 500 in 193ms
+ GET / 500 in 55ms
+ GET /learn?set=1 500 in 282ms
+ GET /learn?set=1 500 in 142ms
+ GET /learn?set=2 500 in 166ms
+ GET /learn?set=2 500 in 64ms
+ GET /learn?set=1 500 in 167ms
+ GET /learn?set=1 500 in 56ms
+ GET /learn 500 in 171ms
+ GET /learn 500 in 59ms
+ GET / 500 in 187ms
+ GET / 500 in 86ms
+ GET / 500 in 160ms
+ GET / 500 in 49ms
+ GET /learn 500 in 153ms
+ GET /learn 500 in 46ms
+ GET /learn?set=1 500 in 248ms
+ GET /learn?set=1 500 in 99ms
+ ✓ Compiled in 3s (1814 modules)
+ GET / 200 in 775ms
+ GET / 200 in 62ms
+ GET / 200 in 51ms
+ GET /learn?set=2 200 in 94ms
+ GET / 200 in 37ms
+ ✓ Compiled in 8.3s (1814 modules)
+ ✓ Compiled in 670ms (1800 modules)
+ GET /learn?set=2 200 in 154ms
+ GET / 200 in 48ms
+ ✓ Compiled in 514ms (1800 modules)
+ ✓ Compiled in 864ms (1800 modules)
+ ✓ Compiled in 1306ms (1800 modules)
+ GET /learn?set=2 200 in 144ms
+ ✓ Compiled in 775ms (1800 modules)
+[?25h

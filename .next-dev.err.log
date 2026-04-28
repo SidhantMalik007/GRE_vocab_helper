@@ -1,0 +1,2802 @@
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from D:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⨯ ./components/LearnClient.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from D:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '}', got '<eof>'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:440:1]
+ [2m437[0m |     .slice(0, 5)
+ [2m438[0m |     .map(([wordId]) => wordsById.get(wordId))
+ [2m439[0m |     .filter((word): word is GREWord => Boolean(word));
+ [2m440[0m |   const flaggedWords = flaggedWordIds.map((wordId) => wordsById.get(wordId)).filter((word): word is GREWord => Boolean(word));
+     : [35;1m                                                                                                                              ^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '}', got '<eof>'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:440:1]
+ [2m437[0m |     .slice(0, 5)
+ [2m438[0m |     .map(([wordId]) => wordsById.get(wordId))
+ [2m439[0m |     .filter((word): word is GREWord => Boolean(word));
+ [2m440[0m |   const flaggedWords = flaggedWordIds.map((wordId) => wordsById.get(wordId)).filter((word): word is GREWord => Boolean(word));
+     : [35;1m                                                                                                                              ^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '}', got '<eof>'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:673:1]
+ [2m670[0m |         correctionTimeoutRef.current = null;
+ [2m671[0m |       }
+ [2m672[0m |     };
+ [2m673[0m |   }, [correctionEndsAt, sessionReady]);
+     : [35;1m                                       ^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '}', got '<eof>'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:943:1]
+ [2m940[0m |         window.clearTimeout(correctionTimeoutRef.current);
+ [2m941[0m |       }
+ [2m942[0m |     };
+ [2m943[0m |   }, []);
+     : [35;1m         ^[0m
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Unexpected eof
+      ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:1165:30]
+ [2m1163[0m |                           </span>
+ [2m1164[0m |                         </button>
+ [2m1165[0m |                       </div>
+      `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from D:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⨯ ./components/LearnClient.tsx
+Error: 
+
+Caused by:
+    0: Failed to read source code from D:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx
+    1: The system cannot find the file specified. (os error 2)
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '</', got 'className'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:793:1]
+ [2m790[0m |                         </button>
+ [2m791[0m |                       </div>
+ [2m792[0m | 
+ [2m793[0m |                       <div className="flex min-h-0 flex-[0.8] flex-col justify-center border-b border-slate-200 px-5 py-[10px] text-center">
+     : [35;1m                           ^^^^^^^^^[0m
+ [2m794[0m |                         <p className="text-[9px] font-semibold uppercase tracking-[0.25em] text-slate-400">Definition</p>
+ [2m795[0m |                         <p className="mt-1.5 text-[17px] font-medium leading-[1.22] text-slate-900">
+ [2m796[0m |                           {activeWord.definition}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '</', got 'className'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:830:1]
+ [2m827[0m |                         </button>
+ [2m828[0m |                       </div>
+ [2m829[0m | 
+ [2m830[0m |                       <div className="flex min-h-0 flex-[0.8] flex-col justify-center border-b border-slate-200 px-5 py-[10px] text-center">
+     : [35;1m                           ^^^^^^^^^[0m
+ [2m831[0m |                         <p className="text-[9px] font-semibold uppercase tracking-[0.25em] text-slate-400">Definition</p>
+ [2m832[0m |                         <p className="mt-1.5 text-[17px] font-medium leading-[1.22] text-slate-900">
+ [2m833[0m |                           {activeWord.definition}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '</', got 'className'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:841:1]
+ [2m838[0m |                         </button>
+ [2m839[0m |                       </div>
+ [2m840[0m | 
+ [2m841[0m |                       <div className="flex min-h-0 flex-[0.8] flex-col justify-center border-b border-slate-200 px-5 py-[10px] text-center">
+     : [35;1m                           ^^^^^^^^^[0m
+ [2m842[0m |                         <p className="text-[9px] font-semibold uppercase tracking-[0.25em] text-slate-400">Definition</p>
+ [2m843[0m |                         <p className="mt-1.5 text-[17px] font-medium leading-[1.22] text-slate-900">
+ [2m844[0m |                           {activeWord.definition}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '</', got 'className'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:849:1]
+ [2m846[0m |                         </button>
+ [2m847[0m |                       </div>
+ [2m848[0m | 
+ [2m849[0m |                       <div className="flex min-h-0 flex-[0.8] flex-col justify-center border-b border-slate-200 px-5 py-[10px] text-center">
+     : [35;1m                           ^^^^^^^^^[0m
+ [2m850[0m |                         <p className="text-[9px] font-semibold uppercase tracking-[0.25em] text-slate-400">Definition</p>
+ [2m851[0m |                         <p className="mt-1.5 text-[17px] font-medium leading-[1.22] text-slate-900">
+ [2m852[0m |                           {activeWord.definition}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '</', got 'className'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:860:1]
+ [2m857[0m |                         </button>
+ [2m858[0m |                       </div>
+ [2m859[0m | 
+ [2m860[0m |                       <div className="flex min-h-0 flex-[0.8] flex-col justify-center border-b border-slate-200 px-5 py-[10px] text-center">
+     : [35;1m                           ^^^^^^^^^[0m
+ [2m861[0m |                         <p className="text-[9px] font-semibold uppercase tracking-[0.25em] text-slate-400">Definition</p>
+ [2m862[0m |                         <p className="mt-1.5 text-[17px] font-medium leading-[1.22] text-slate-900">
+ [2m863[0m |                           {activeWord.definition}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ ./components/LearnClient.tsx
+Error:   [31mx[0m Expected '</', got 'className'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\components\LearnClient.tsx[0m:860:1]
+ [2m857[0m |                         </button>
+ [2m858[0m |                       </div>
+ [2m859[0m | 
+ [2m860[0m |                       <div className="flex min-h-0 flex-[0.8] flex-col justify-center border-b border-slate-200 px-5 py-[10px] text-center">
+     : [35;1m                           ^^^^^^^^^[0m
+ [2m861[0m |                         <p className="text-[9px] font-semibold uppercase tracking-[0.25em] text-slate-400">Definition</p>
+ [2m862[0m |                         <p className="mt-1.5 text-[17px] font-medium leading-[1.22] text-slate-900">
+ [2m863[0m |                           {activeWord.definition}
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./components/LearnClient.tsx
+./app/learn/page.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./context/AppContext.tsx
+Attempted import error: 'applySM2Review' is not exported from '@/lib/sm2' (imported as 'applySM2Review').
+
+Import trace for requested module:
+./context/AppContext.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./context/AppContext.tsx
+Attempted import error: 'applySM2Review' is not exported from '@/lib/sm2' (imported as 'applySM2Review').
+
+Import trace for requested module:
+./context/AppContext.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./context/AppContext.tsx
+Attempted import error: 'applySM2Review' is not exported from '@/lib/sm2' (imported as 'applySM2Review').
+
+Import trace for requested module:
+./context/AppContext.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./context/AppContext.tsx
+Attempted import error: 'applySM2Review' is not exported from '@/lib/sm2' (imported as 'applySM2Review').
+
+Import trace for requested module:
+./context/AppContext.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./context/AppContext.tsx
+Attempted import error: 'applySM2Review' is not exported from '@/lib/sm2' (imported as 'applySM2Review').
+
+Import trace for requested module:
+./context/AppContext.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./context/AppContext.tsx
+Attempted import error: 'applySM2Review' is not exported from '@/lib/sm2' (imported as 'applySM2Review').
+
+Import trace for requested module:
+./context/AppContext.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ TypeError: undefined is not a function
+    at Array.filter (<anonymous>)
+    at getDueWords (lib\word-utils.ts:5:16)
+    at HomeClient.useMemo[dueWords] (components\HomeClient.tsx:15:45)
+    at HomeClient (components\HomeClient.tsx:15:27)
+  3 |
+  4 | export function getDueWords(words: GREWord[], batchSize: number): GREWord[] {
+> 5 |   return words.filter(isDueToday).slice(0, batchSize);
+    |                ^
+  6 | }
+  7 |
+  8 | export function sentimentLabel(sentiment: Sentiment) { {
+  digest: '4241942993'
+}
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⨯ ./lib/session.ts
+Error:   [31mx[0m Expression expected
+    ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\lib\session.ts[0m:13:1]
+ [2m10[0m |   // words where dueDate <= today AND seenCount > 0.
+ [2m11[0m |   // Sort by dueDate ascending (most overdue first).
+ [2m12[0m |   // Cap at min(dailyTarget / 2, 15).
+ [2m13[0m |     .slice(0, Math.floor(dailyTarget / 2));
+    : [35;1m    ^[0m
+ [2m14[0m | 
+ [2m15[0m |   // Pool 2: New cards
+ [2m16[0m |   // words where seenCount = 0, drawn sequentially from the master word list.
+    `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./lib/session.ts
+./components/LearnClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⨯ ./data/foundation30.ts
+Error:   [31mx[0m Unexpected token `admonish`. Expected ... , *,  (, [, :, , ?, =, an identifier, public, protected, private, readonly, <.
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\data\foundation30.ts[0m:206:1]
+ [2m203[0m |   },
+ [2m204[0m |   {
+ [2m205[0m |     "id": "19",
+ [2m206[0m |     "word": "Affected",to admonish the students for talking.",
+     : [35;1m                          ^^^^^^^^[0m
+ [2m207[0m |     "usage_tech": "The linter will admonish you if you try to use 'eval()'."
+ [2m208[0m |   },
+ [2m209[0m |   {
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./data/foundation30.ts
+./lib/storage.ts
+./context/AppContext.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⨯ ./data/foundation30.ts
+Error:   [31mx[0m Unexpected token `;`. Expected identifier, string literal, numeric literal or [ for the computed key
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\data\foundation30.ts[0m:206:1]
+ [2m203[0m |   },
+ [2m204[0m |   {
+ [2m205[0m |     "id": "19",
+ [2m206[0m |     "word": "Affected",;
+     : [35;1m                       ^[0m
+ [2m207[0m | 
+ [2m208[0m | const defaultSRS = {
+ [2m209[0m |   lastReviewed: null,
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./data/foundation30.ts
+./lib/storage.ts
+./context/AppContext.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⨯ TypeError: undefined is not a function
+    at Array.filter (<anonymous>)
+    at getDueWords (lib\word-utils.ts:5:16)
+    at HomeClient.useMemo[dueWords] (components\HomeClient.tsx:15:45)
+    at HomeClient (components\HomeClient.tsx:15:27)
+  3 |
+  4 | export function getDueWords(words: GREWord[], batchSize: number): GREWord[] {
+> 5 |   return words.filter(isDueToday).slice(0, batchSize);
+    |                ^
+  6 | }
+  7 |
+  8 | export function sentimentLabel(sentiment: Sentiment) { {
+  digest: '4241942993'
+}
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⚠ ./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/LearnClient.tsx
+
+./lib/word-utils.ts
+Attempted import error: 'isDueToday' is not exported from '@/lib/sm2' (imported as 'isDueToday').
+
+Import trace for requested module:
+./lib/word-utils.ts
+./components/HomeClient.tsx
+ ⨯ TypeError: undefined is not a function
+    at Array.filter (<anonymous>)
+    at getDueWords (lib\word-utils.ts:5:16)
+    at HomeClient.useMemo[dueWords] (components\HomeClient.tsx:15:45)
+    at HomeClient (components\HomeClient.tsx:15:27)
+  3 |
+  4 | export function getDueWords(words: GREWord[], batchSize: number): GREWord[] {
+> 5 |   return words.filter(isDueToday).slice(0, batchSize);
+    |                ^
+  6 | }
+  7 |
+  8 | export function sentimentLabel(sentiment: Sentiment) { {
+  digest: '4241942993'
+}
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ ./components/LearnClient.tsx
+Attempted import error: 'buildSessionQueue' is not exported from '@/lib/session' (imported as 'buildSessionQueue').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'buildSessionQueue' is not exported from '@/lib/session' (imported as 'buildSessionQueue').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+ ⚠ ./components/LearnClient.tsx
+Attempted import error: 'buildSessionQueue' is not exported from '@/lib/session' (imported as 'buildSessionQueue').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'buildSessionQueue' is not exported from '@/lib/session' (imported as 'buildSessionQueue').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+ ⚠ ./components/LearnClient.tsx
+Attempted import error: 'buildSessionQueue' is not exported from '@/lib/session' (imported as 'buildSessionQueue').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'buildSessionQueue' is not exported from '@/lib/session' (imported as 'buildSessionQueue').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+ ⚠ ./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+ ⚠ ./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+
+./components/LearnClient.tsx
+Attempted import error: 'reinsertCard' is not exported from '@/lib/session' (imported as 'reinsertCard').
+
+Import trace for requested module:
+./components/LearnClient.tsx
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\page.js',
+  page: '/'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[Error: ENOENT: no such file or directory, open 'D:\Vibe coding\GRE_vocab_helper\.next\server\app\learn\page.js'] {
+  errno: -4058,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: 'D:\\Vibe coding\\GRE_vocab_helper\\.next\\server\\app\\learn\\page.js',
+  page: '/learn'
+}
+ ⨯ [Error: Cannot find module 'D:\Vibe coding\GRE_vocab_helper\.next\server\pages\_document.js'
+Require stack:
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\require.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\load-components.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\utils.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\options.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\swc\index.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\build\next-config-ts\transpile-config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\config.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\next.js
+- D:\Vibe coding\GRE_vocab_helper\node_modules\next\dist\server\lib\start-server.js] {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [Array]
+}
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+ ⨯ [TypeError: Cannot read properties of undefined (reading '/_app')]
+[TypeError: Cannot read properties of undefined (reading '/_app')]
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Vibe coding\GRE_vocab_helper\.next\cache\webpack\server-development\5.pack.gz_' -> 'D:\Vibe coding\GRE_vocab_helper\.next\cache\webpack\server-development\5.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Vibe coding\GRE_vocab_helper\.next\cache\webpack\client-development\1.pack.gz_' -> 'D:\Vibe coding\GRE_vocab_helper\.next\cache\webpack\client-development\1.pack.gz'
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename 'D:\Vibe coding\GRE_vocab_helper\.next\cache\webpack\client-development\0.pack.gz_' -> 'D:\Vibe coding\GRE_vocab_helper\.next\cache\webpack\client-development\0.pack.gz'
+ ⨯ ./data/foundation30.ts
+Error:   [31mx[0m Expected ',', got '{'
+     ,-[[36;1;4mD:\Vibe coding\GRE_vocab_helper\data\foundation30.ts[0m:676:1]
+ [2m673[0m |     "mnemonic": "ARGOT: The street vendor's secret argot lets him trade jokes only his customers understand.",
+ [2m674[0m |     "usage_general": "Understanding the local argot is essential for blending in with the community.",
+ [2m675[0m |     "usage_tech": "Startups often develop a unique argot that can be confusing to external consultants not familiar with the company's culture."
+ [2m676[0m |     {
+     : [35;1m    ^[0m
+ [2m677[0m |     "id": "61",
+ [2m678[0m |     "word": "ARDUOUS",
+ [2m679[0m |     "sentiment": -1,
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./data/foundation30.ts
+./lib/storage.ts
+./context/AppContext.tsx
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:30)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                              ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.set`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:8:58)
+   6 |   searchParams: { set?: string; mode?: "redo" };
+   7 | }) {
+>  8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+     |                                                          ^
+   9 |   const mode = searchParams.mode || "default";
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+Error: Route "/learn" used `searchParams.mode`. `searchParams` should be awaited before using its properties. Learn more: https://nextjs.org/docs/messages/sync-dynamic-apis
+    at LearnPage (app\learn\page.tsx:9:29)
+   7 | }) {
+   8 |   const setId = searchParams.set ? parseInt(searchParams.set) : 1;
+>  9 |   const mode = searchParams.mode || "default";
+     |                             ^
+  10 |
+  11 |   return <LearnClient setId={setId} mode={mode} />;
+  12 | }
